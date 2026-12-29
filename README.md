@@ -1,11 +1,29 @@
-# SE Lab 1
+# Software Engineering Lab 1
 
-Section A: Baptist John
+**Name:** Baptist John  
+**Section:** A
 
-This is my first GitHub project.
+## 1. Version Control Systems
+Practising Git and GitHub, including repository creation, commits, branching, pull requests, and conflict resolution.
 
-Line from main.
+## 2. Software Engineering Tools and SDLC
+Exploring SDLC, UML diagrams, code editors, and linters.
 
-Added from my feature branch.
+### UML Diagrams
+- Use Case Diagram – Library Management System.
+- Class Diagram – To-Do List Application.
+- Activity Diagram – User Login Process.
 
-Line from feature.
+### Code Quality
+Using JavaScript and ESLint to identify errors and improve code quality.
+
+## 3. Agile Methodology
+Conducting a mock Agile sprint for an e-commerce website, including:
+- Writing and prioritizing user stories.
+- Estimating story points.
+- Breaking stories into tasks.
+- Sprint planning and board organization.
+- Sprint review and retrospective.
+
+## Tools Used
+Git, GitHub, Visual Studio Code, UML tools, JavaScript, and ESLint.
