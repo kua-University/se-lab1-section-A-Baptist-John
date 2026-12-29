@@ -1,30 +1,39 @@
-git add -A
-git commit -m "Add Agile sprint plan"
-git push# Mock Agile Sprint: E-commerce Website
+# Mock Agile Sprint: E-commerce Website
 
-## User stories (MoSCoW priority, story points)
+## Project Scenario
+Develop a simple e-commerce website with user authentication, product listing and search, shopping cart, and order placement and confirmation.
 
-| ID | User story | Priority | Points |
-|----|------------|----------|--------|
-| US1 | As a customer, I want to sign up, so that I can have my own account. | Must | 3 |
-| US2 | As a customer, I want to log in, so that I can access my cart and orders. | Must | 3 |
-| US3 | As a customer, I want to browse products, so that I can see what is for sale. | Must | 3 |
-| US4 | As a customer, I want to add items to my cart, so that I can review them before checkout. | Must | 5 |
-| US5 | As a customer, I want to place an order, so that I can buy the items in my cart. | Must | 8 |
-| US6 | As a customer, I want to search products by name, so that I can find what I need quickly. | Should | 3 |
+## User Stories
+
+| ID | User Story | Priority | Points |
+|---|---|---|---|
+| US1 | As a customer, I want to sign up, so that I can have an account. | Must | 3 |
+| US2 | As a customer, I want to log in, so that I can access my account. | Must | 3 |
+| US3 | As a customer, I want to browse products, so that I can see available products. | Must | 3 |
+| US4 | As a customer, I want to add items to my cart, so that I can review purchases. | Must | 5 |
+| US5 | As a customer, I want to place an order, so that I can buy products. | Must | 8 |
+| US6 | As a customer, I want to search products, so that I can find them quickly. | Should | 3 |
 | US7 | As a customer, I want an order confirmation, so that I know my order was received. | Should | 2 |
 
-## Task breakdown
+## Task Breakdown
 
-| Story | Tasks | Assigned to |
-|-------|-------|-------------|
-| US1 | Design signup form; validate input; save user to database; test | |
-| US2 | Design login form; check credentials; show errors; test | |
-| US3 | Create product table; build listing page; test | |
-| US4 | Add-to-cart button; store cart; view and remove items; test | |
-| US5 | Checkout page; save order; clear cart; test | |
-| US6 | Search box; search query; show results; test | |
-| US7 | Confirmation page; show order number and items; test | |
+| Story | Tasks | Assigned To |
+|---|---|---|
+| US1 | Design signup form, validate input, save user, test. | Baptist John |
+| US2 | Design login form, check credentials, test. | Baptist John |
+| US3 | Create product data and listing page, test. | Baptist John |
+| US4 | Implement cart functions and test. | Baptist John |
+| US5 | Create checkout, save orders, test. | Baptist John |
+| US6 | Create search function and display results. | Baptist John |
+| US7 | Create confirmation page and display order details. | Baptist John |
 
-## Board columns
-Backlog, To Do, In Progress, Done
+## Sprint Board
+Backlog → To Do → In Progress → Done
+
+## Sprint Review
+Review completed user stories, tasks, sprint board, and challenges.
+
+## Sprint Retrospective
+- What went well?
+- What could be improved?
+- What actions should be taken in the next sprint?
